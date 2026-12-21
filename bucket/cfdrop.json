@@ -1,12 +1,12 @@
 {
-  "version": "0.2.2",
+  "version": "0.3.0",
   "description": "CF Drop — BYOA static file hosting & sharing on Cloudflare Workers, R2, and Workers KV",
   "homepage": "https://github.com/synapair/cfdrop",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/synapair/cfdrop/releases/download/v0.2.2/cfdrop-cli-windows-x64.zip",
-      "hash": "1369fd56508ee3d02fd47eb4687fe3839e131fe5c69f2be2b35cab424614b774"
+      "url": "https://github.com/synapair/cfdrop/releases/download/v0.3.0/cfdrop-cli-windows-x64.zip",
+      "hash": "de89b9295922b502a0c4a2162bfc54a62ddce0af3d3e42edfe654af88d55af54"
     }
   },
   "bin": "cfdrop.exe",
