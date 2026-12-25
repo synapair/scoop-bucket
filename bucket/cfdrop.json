@@ -1,12 +1,12 @@
 {
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Share files from your own Cloudflare account",
   "homepage": "https://github.com/synapair/cfdrop",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/synapair/cfdrop/releases/download/v0.4.0/cfdrop-cli-windows-x64.zip",
-      "hash": "daed50a756c2b1650071f58f5623c76c031d5485a4289fc7f433bda89f121e89"
+      "url": "https://github.com/synapair/cfdrop/releases/download/v0.4.1/cfdrop-cli-windows-x64.zip",
+      "hash": "2553bd9c836077efd0dc7e95ac9651d0dfe26ecb0f18609b4a9459af8a01adc9"
     }
   },
   "bin": "cfdrop.exe",
